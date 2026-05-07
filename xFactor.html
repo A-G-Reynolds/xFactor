@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- last updated 05/03/2026 -->
+<html>
+    <head>
+        <title>X Factor</title>
+        <link rel="stylesheet" type="text/css" href="xFactor.css">
+        <script src="xFactor.js" defer></script>
+    </head>
+<body>
+    <div class="calc_header">
+        <h1 class="calc_title">Factor</h1>
+        <button class="info_btn" onclick="toggleInfo()" aria-label="About">&#x24D8;</button>
+    </div>
+
+    <div class="info_panel" id="info_panel">
+        <p class="info_text">FACTOR is a calculator that factors equations. 
+            It supports linear, quadratic, cubic, and quartic expressions. 
+            Enter any polynomial in standard algebraic form, and get its factored form.</p>
+        <hr class="info_divider">
+        <p class="info_meta">AUTHOR: A G Reynolds &copy; 2026</p>
+        <p class="info_meta">All rights reserved. For personal and educational use only.</p>
+    </div>
+            
+    <div class="panel" id="factoringEq_panel">
+        <div class="calc_display" id="factoringEq_display">0</div>
+            <div class="calc_grid">
+                <button class="calc_btn opr" onclick="factoringEq.pressX()">x</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressSquare()">x<sup>2</sup></button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpnCls('(')">(</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpnCls(')')">)</button>
+
+                <button class="calc_btn" onclick="factoringEq.pressNum('7')">7</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('8')">8</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('9')">9</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpr('/')">&divide;</button>
+
+                <button class="calc_btn" onclick="factoringEq.pressNum('4')">4</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('5')">5</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('6')">6</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpr('*')">&times;</button>
+
+                <button class="calc_btn" onclick="factoringEq.pressNum('1')">1</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('2')">2</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('3')">3</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpr('-')">-</button>
+
+                <button class="calc_btn zero" onclick="factoringEq.pressNum('0')">0</button>
+                <button class="calc_btn" onclick="factoringEq.pressNum('.')">.</button>
+                <button class="calc_btn opr" onclick="factoringEq.pressOpr('+')">+</button>
+
+                <button class="calc_btn" onclick="factoringEq.toggle()">+/-</button>
+                <button class="calc_btn opr back_btn" onclick="factoringEq.back()">&larr;</button>
+                <button class="calc_btn clr" onclick="factoringEq.clear()">C</button>
+                <button class="calc_btn calc_equals zero" onclick="factoringEq.solve()">=</button>
+            </div>
+        <div class="funct_output" id="factoringEq_output"></div>
+    </div>        
+</body>
